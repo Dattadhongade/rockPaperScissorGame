@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor Game </title>
+    <link rel="stylesheet" href="style.css?v=2">
+
+</head>
+
+<body>
+
+    <div class="container">
+        <h1 class="titile">
+            Rock Paper Scissor
+        </h1>
+        <div class="weapon-box">
+            <h3>Select your choice</h3>
+            <div class="weapons">
+                <div class="rock">
+                    <img src="images/rock.png" alt="rock">
+                </div>
+                <div class="paper">
+                    <img src="images/paper.png" alt="paper">
+                </div>
+                <div class="scissor">
+                    <img src="images/scissors.png" alt="scissors">
+                </div>
+            </div>
+        </div>
+        <div class="player-choices">
+            <h3>Player <span> v/s </span> Computer</h3>
+            <div class="player-choice">
+                <img src="images/rock.png" alt="rock">
+            </div>
+            <div class="computer-choice">
+                <img src="images/rock.png" alt="rock">
+            </div>
+        </div>
+        <div class="result-box">
+            <h3></h3>
+            <button class="play-again">
+                &#x21BB; Play Again
+            </button>
+        </div>
+        <div class="score-box">
+            <div class="won">
+                <h3>Won : <span id="won">0</span></h3>
+            </div>
+            <div class="lost">
+                <h3>Lost : <span id="lost">0</span></h3>
+            </div>
+            <div class="draw">
+                <h3>Draw : <span id="draw" >0</span></h3>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
